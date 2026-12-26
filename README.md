@@ -1,5 +1,12 @@
 ## 🔬 Projects
 
+### [Knowledge Assistant: document-aware RAG](https://github.com/Atharva01/knowledge-assistant)
+*Ask questions across your PDFs and get answers that cite the section they came from*
+- Document-aware RAG assistant that keeps each PDF's structure (headings, sections, tables) through ingestion, so both search and the agent can use it.
+- Docling and docling.rs ingestion, hybrid search with reranking, and a LangGraph agent with tools for outlines, sections and exact-phrase lookup, plus a tool-call budget.
+- Evaluated on QASPER: reranking raised in-paper recall@5 from 0.65 to 0.77.
+- FastAPI, Qdrant, Voyage AI, DeepSeek/Sarvam
+
 ### [RagRefine: Post retrieval refinement library](https://github.com/Atharva01/ragrefine)
 *Lightweight retrieval refinement for RAG systems*
 - Retriever-agnostic refinement library for RAG and agentic AI workflows
